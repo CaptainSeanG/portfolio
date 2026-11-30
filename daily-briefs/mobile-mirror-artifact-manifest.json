@@ -1,6 +1,6 @@
 {
   "authority": "verified_chronicle_publication_artifact",
-  "current_publication_id": "chronicle-c5171a6f4cc3e3e52980",
+  "current_publication_id": "chronicle-5e0acdc70eb56cdedb78",
   "immutable_artifacts": {
     "daily-briefs/2026-08-07-joshua-daily-brief.pdf": {
       "brief_id": "2026-08-07-joshua-morning-paper",
@@ -607,16 +607,24 @@
       "digest": "62ecd40844e373e8c76ce483d1ca9941ffbdaf7339661247b76ec1da6e849d0a",
       "issue_number": 102,
       "publication_id": "chronicle-c5171a6f4cc3e3e52980"
+    },
+    "daily-briefs/2026-11-30-joshua-daily-brief.pdf": {
+      "artifact_class": "immutable_dated_artifact",
+      "brief_id": "2026-11-30-joshua-morning-paper",
+      "canonical_relative_path": "2026-11-30-issue-103-joshua-daily-brief.pdf",
+      "digest": "de3d1323cda464d8f8d768e6235f44c852c0295ce9b02a21174b8cc11b43ca1a",
+      "issue_number": 103,
+      "publication_id": "chronicle-5e0acdc70eb56cdedb78"
     }
   },
   "mutable_aliases": {
     "joshua-daily-brief.pdf": {
       "artifact_class": "mutable_current_alias",
-      "brief_id": "2026-11-27-joshua-morning-paper",
-      "canonical_relative_path": "2026-11-27-issue-102-joshua-daily-brief.pdf",
-      "digest": "62ecd40844e373e8c76ce483d1ca9941ffbdaf7339661247b76ec1da6e849d0a",
-      "issue_number": 102,
-      "publication_id": "chronicle-c5171a6f4cc3e3e52980"
+      "brief_id": "2026-11-30-joshua-morning-paper",
+      "canonical_relative_path": "2026-11-30-issue-103-joshua-daily-brief.pdf",
+      "digest": "de3d1323cda464d8f8d768e6235f44c852c0295ce9b02a21174b8cc11b43ca1a",
+      "issue_number": 103,
+      "publication_id": "chronicle-5e0acdc70eb56cdedb78"
     }
   },
   "reconciliation_events": [
